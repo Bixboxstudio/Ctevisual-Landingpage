@@ -1,0 +1,9 @@
+{
+  "name": "landing-page-terpandu",
+  "description": "Landing page satu halaman untuk artist dan studio kreatif, dipandu lewat form isian singkat: kerangka, karya, detail order, dua arah desain, lalu halaman jadi.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Bixboxstudio"
+  },
+  "keywords": ["artist", "landing page", "portfolio", "vtuber", "anime", "emote", "commission"]
+}
