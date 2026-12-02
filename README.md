@@ -19,7 +19,7 @@ Yang belum diberikan artist ditandai "belum ada", tidak dikarang.
 ### Di Claude Code
 
 ```
-/plugin marketplace add Bixboxstudio/landing-page-terpandu
+/plugin marketplace add Bixboxstudio/Ctevisual-Landingpage
 /plugin install landing-page-terpandu@landing-page-terpandu
 ```
 
