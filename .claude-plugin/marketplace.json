@@ -1,0 +1,18 @@
+{
+  "name": "landing-page-terpandu",
+  "owner": {
+    "name": "Bixboxstudio"
+  },
+  "metadata": {
+    "description": "Skill Claude untuk membuat landing page satu halaman bagi artist dan studio kreatif, dipandu lewat form isian singkat.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "landing-page-terpandu",
+      "source": "./plugins/landing-page-terpandu",
+      "description": "Landing page satu halaman untuk artist (ilustrasi 2D, anime, VTuber, DnD, tarot, 3D, dan lainnya), dipandu lewat form isian dan popup singkat.",
+      "version": "1.0.0"
+    }
+  ]
+}
